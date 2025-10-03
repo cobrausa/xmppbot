@@ -1,0 +1,34 @@
+# قائمة الأنماط المفلترة
+# يمكن إضافة regex أو كلمات مفتاحية
+# الكلمات المفتاحية (تطابق جزئي)
+spam
+ads?
+promo.*code
+buy.*now
+cheap.*price
+discount.*offer
+
+# الروابط والمجالات
+http://
+https://
+www\.
+\.com
+\.org
+\.net
+\.tk
+\.ml
+\.ga
+
+# أنماط السبام
+free.*money
+win.*prize
+click.*here
+limited.*time
+special.*offer
+
+# حماية الخصوصية
+@.*\.com
+@.*\.org
+phone.*number
+credit.*card
+password

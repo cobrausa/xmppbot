@@ -1,0 +1,434 @@
+# =============================================
+# قائمة الكلمات المسيئة والممنوعة - Arabic/English
+# =============================================
+
+# =======================
+# كلمات عربية مسيئة
+# =======================
+
+# شتائم وعبارات مسيئة
+كلب
+حمار
+خنزير
+بقرة
+قرد
+حيوان
+عاهة
+معوق
+مجنون
+مريض
+غبي
+احمق
+ابله
+ساذج
+جاهل
+كس
+طيز
+شرموطة
+عاهر
+زانية
+قحبة
+داعر
+فاجر
+منحرف
+شاذ
+لوطي
+سحاق
+زنا
+فحش
+قذر
+وسخ
+نتن
+رجعي
+متخلف
+همجي
+بربري
+سفاح
+قاتل
+لص
+حرامي
+نصاب
+محتال
+خائن
+عميل
+خول
+كحبة
+طابور
+عيلة
+نعال
+جربوع
+هطف
+هبلة
+مصابة
+مغفلة
+تفاحة
+
+# إهانات دينية
+كافر
+ملحد
+زنديق
+مرتد
+داعر
+فاسق
+منافق
+ملعون
+لعنة
+لعيني
+تافه
+ساقط
+هابط
+
+# إهانات عرقية وقبلية
+عبد
+خول
+زنطي
+شامي
+مصري
+سعودي
+خليجي
+بدوي
+فلاح
+نوبي
+صعيدي
+سوداني
+يمني
+شيعي
+سني
+علوي
+درزي
+مسيحي
+يهودي
+صهيوني
+
+# تهديدات وعنف
+اقتلك
+أذبحك
+أعدمك
+أحرقك
+أفجرك
+أدمرك
+أنهيك
+أكسرك
+أضربك
+أشجك
+أفصلك
+أطردك
+أعدم
+قتل
+ذبح
+حرق
+تفجير
+انتحار
+انتحاري
+تفخيخ
+نسف
+دمر
+حطم
+كسر
+ضرب
+شج
+جرح
+ألم
+موت
+قتال
+شجار
+عراك
+عنف
+بلطجة
+
+# =======================
+# كلمات إنجليزية مسيئة
+# =======================
+
+# شتائم مباشرة
+fuck
+shit
+asshole
+bastard
+bitch
+whore
+slut
+cunt
+pussy
+dick
+cock
+prick
+douchebag
+motherfucker
+son of a bitch
+damn
+hell
+screw you
+fuck you
+fuck off
+piss off
+bugger off
+bloody hell
+bullshit
+crap
+darn
+dammit
+
+# إهانات عنصرية
+nigger
+nigga
+chink
+spic
+kike
+gook
+raghead
+towelhead
+camel jockey
+sand nigger
+white trash
+redneck
+cracker
+honky
+gook
+wetback
+beaner
+
+# إهانات جنسية
+pervert
+perverted
+deviant
+deviant
+pedophile
+rapist
+molest
+incest
+bestiality
+necrophilia
+voyeur
+exhibitionist
+prostitute
+hooker
+call girl
+escort
+stripper
+porn
+porno
+xxx
+erotic
+sexy
+nude
+naked
+orgy
+orgasm
+masturbate
+masturbation
+ejaculate
+semen
+cum
+blowjob
+handjob
+tit
+boob
+breast
+nipple
+vagina
+penis
+testicle
+clitoris
+
+# إهانات بالإعاقة
+retard
+retarded
+moron
+idiot
+imbecile
+cretin
+spastic
+cripple
+gimp
+retard
+lame
+dumb
+stupid
+feeble
+handicapped
+disabled
+retardation
+mongoloid
+down syndrome
+
+# تهديدات وعنف
+kill
+murder
+assassinate
+execute
+slaughter
+butcher
+massacre
+genocide
+suicide
+bomb
+explode
+detonate
+terrorist
+terrorism
+shoot
+gun
+weapon
+knife
+stab
+punch
+hit
+beat
+fight
+violence
+violent
+attack
+assault
+rape
+abuse
+torture
+tortured
+harm
+hurt
+pain
+suffer
+die
+death
+dead
+corpse
+grave
+coffin
+
+# كلمات تحريضية
+hate
+hatred
+racist
+racism
+sexist
+sexism
+homophobic
+transphobic
+bigot
+bigotry
+discriminate
+discrimination
+prejudice
+supremacist
+nazi
+fascist
+ku klux klan
+isis
+al qaeda
+taliban
+boko haram
+
+# =======================
+# رموز وإيموجي مسيئة
+# =======================
+
+# رموز غير لائقة
+🖕
+👊
+💀
+🔪
+🔫
+💣
+💩
+🍆
+🍑
+🌮
+
+# =======================
+# عبارات تحريضية
+# =======================
+
+# تحريض على الكراهية
+اطردو
+اخرجو
+احظرو
+سيبو
+خلو
+روحو
+انقلعو
+اخرسو
+اسكتو
+كفاية
+تستاهل
+يستاهل
+يستاهلون
+الله ياخذك
+الله لا يوفقك
+ربنا يعاقبك
+عقابك
+عذابك
+ويلك
+ويليلك
+تبا لك
+لعنة الله
+غضب الله
+سخط الله
+
+# =======================
+# كلمات احتيال ونصب
+# =======================
+
+# احتيال مالي
+تحويل
+حوالة
+بطاقة
+ائتمان
+رقم سري
+pin
+كود
+تأكيد
+حساب
+بنك
+ PayPal
+paypal
+bitcoin
+bit coin
+crypto
+currency
+investment
+استثمار
+ربح
+أرباح
+مكسب
+مكاسب
+ثروة
+غني
+ثراء
+مال
+أموال
+ثمن
+سعر
+خصم
+عرض
+صفقة
+مجاني
+هدية
+جائزة
+مسابقة
+يانصيب
+قرعة
+# احتيال إلكتروني
+هاك
+اختراق
+سيرفر
+خادم
+برمجة
+سكريبت
+كود
+برنامج
+تطبيق
+app
+application
+سوفت وير
+هاكينج
+كراكنج
+كسر
+تجاوز
+تخطي
+حماية
+أمان
+security
+حظر
+منع
+block
+filter
